@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <!-- Main css file -->
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
+    <title>Add New User - AdminPanel</title>
+  </head>
+  <body class="add-user-page">
+    <main>
+      <div class="dashboard-container d-flex">
+        <!-- sidebar -->
+        <div class="sidebar d-flex flex-column align-items-center p-3">
+          <img class="w-75" src="./imgs/Link.png" alt="" />
+          <div class="flex-grow-1 w-100 mt-5">
+            <a
+              href="./index.html"
+              class="side-item d-block p-3 rounded-2 text-white text-decoration-none"
+              >Users</a
+            >
+          </div>
+          <div class="w-100 pt-4 border-top border-dark">
+            <button class="logout-btn text-danger w-100 py-2 ps-4 text-start">
+              Logout
+            </button>
+          </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="content flex-grow-1 d-flex flex-column">
+          <!-- Header -->
+          <header
+            class="page-header py-2 px-4 container-fluid d-flex align-items-center justify-content-between"
+          >
+            <nav aria-label="breadcrumb" class="left-col d-flex align-items-center gap-2">
+              <a href="./index.html" class="breadcrumb-link">Dashboard</a>
+              <span class="breadcrumb-sep">&rsaquo;</span>
+              <a href="./index.html" class="breadcrumb-link">Users</a>
+              <span class="breadcrumb-sep">&rsaquo;</span>
+              <span class="breadcrumb-current">Add New User</span>
+            </nav>
+
+            <div class="right-col d-flex align-items-center gap-3">
+              <span class="admin-avatar">AH</span>
+              <div class="d-flex flex-column lh-sm">
+                <span class="admin-name">Ahmed Hesham</span>
+                <span class="admin-role">Super Admin</span>
+              </div>
+            </div>
+          </header>
+
+          <!-- Page Body -->
+          <div class="page-body container-fluid px-4 py-3 flex-grow-1">
+            <!-- Title & Back Button -->
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+              <div>
+                <h1 class="page-title mb-1">Add New User</h1>
+                <p class="page-subtitle mb-0">
+                  Fill in the form below to create a new user account in the system
+                </p>
+              </div>
+              <a
+                href="./index.html"
+                class="btn back-btn d-inline-flex align-items-center gap-2"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <line x1="19" y1="12" x2="5" y2="12" />
+                  <polyline points="12 19 5 12 12 5" />
+                </svg>
+                <span>Back to Users</span>
+              </a>
+            </div>
+
+            <!-- Centered Form Card -->
+            <div class="user-form-card mx-auto">
+              <div class="user-form-header">
+                <h2 class="card-heading mb-1">User Details</h2>
+                <p class="card-subtext mb-0">
+                  Please provide the personal and employment information for the new user.
+                </p>
+              </div>
+
+              <form id="addUserForm" novalidate>
+                <div class="user-form-body">
+                  <!-- Full Name -->
+                  <div class="mb-3">
+                    <label for="fullName" class="form-label field-label">
+                      Full Name <span class="required-star">*</span>
+                    </label>
+                    <div class="input-icon-wrap">
+                      <span class="input-icon" aria-hidden="true">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="16"
+                          height="16"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.8"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                          <circle cx="12" cy="7" r="4" />
+                        </svg>
+                      </span>
+                      <input
+                        type="text"
+                        class="form-control custom-input"
+                        id="fullName"
+                        name="fullName"
+                        placeholder="e.g. John Doe"
+                        required
+                      />
+                    </div>
+                    <div class="field-hint">
+                      Enter the first and last name of the employee
+                    </div>
+                  </div>
+
+                  <!-- Role & Salary Row -->
+                  <div class="row g-3 mb-3">
+                    <div class="col-md-6">
+                      <label for="userRole" class="form-label field-label">
+                        Role / Position <span class="required-star">*</span>
+                      </label>
+                      <div class="input-icon-wrap">
+                        <span class="input-icon" aria-hidden="true">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="16"
+                            height="16"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.8"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          >
+                            <rect width="20" height="14" x="2" y="7" rx="2" ry="2" />
+                            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+                          </svg>
+                        </span>
+                        <select
+                          class="form-select custom-select"
+                          id="userRole"
+                          name="role"
+                          required
+                        >
+                          <option value="" selected disabled>Select a role...</option>
+                          <option value="Super Admin">Super Admin</option>
+                          <option value="Admin">Admin</option>
+                          <option value="Software Engineer">Software Engineer</option>
+                          <option value="Product Manager">Product Manager</option>
+                          <option value="UI/UX Designer">UI/UX Designer</option>
+                          <option value="HR Manager">HR Manager</option>
+                        </select>
+                      </div>
+                    </div>
+
+                    <div class="col-md-6">
+                      <label for="userSalary" class="form-label field-label">
+                        Salary (Annual) <span class="required-star">*</span>
+                      </label>
+                      <div class="input-icon-wrap">
+                        <span class="input-icon input-icon-dollar" aria-hidden="true">$</span>
+                        <input
+                          type="text"
+                          class="form-control custom-input"
+                          id="userSalary"
+                          name="salary"
+                          placeholder="e.g. $85,000 / yr"
+                          required
+                        />
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Email Address -->
+                  <div class="mb-0">
+                    <label for="userEmail" class="form-label field-label">
+                      Email Address <span class="required-star">*</span>
+                    </label>
+                    <div class="input-icon-wrap">
+                      <span class="input-icon" aria-hidden="true">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="16"
+                          height="16"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.8"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <rect width="20" height="16" x="2" y="4" rx="2" />
+                          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                        </svg>
+                      </span>
+                      <input
+                        type="email"
+                        class="form-control custom-input"
+                        id="userEmail"
+                        name="email"
+                        placeholder="e.g. john.doe@company.com"
+                        required
+                      />
+                    </div>
+                    <div class="field-hint">
+                      Company email address used for system login notifications
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Card Footer Actions -->
+                <div class="user-form-footer d-flex justify-content-end align-items-center gap-2">
+                  <a href="./index.html" class="btn cancel-btn">Cancel</a>
+                  <button
+                    type="submit"
+                    class="btn save-user-btn d-inline-flex align-items-center gap-2"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    <span>Save User</span>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>

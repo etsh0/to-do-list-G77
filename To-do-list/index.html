@@ -60,7 +60,9 @@
                   View, manage and update user information and employee salaries
                 </p>
               </div>
-              <button class="add-user btn px-3 bg-primary">Add User</button>
+              <a href="./add-user.html" class="add-user btn px-3 bg-primary"
+                >Add User</a
+              >
             </div>
             <!-- Table -->
             <div class="bg-white shadow-sm border border-1 mt-4">
@@ -69,9 +71,10 @@
               >
                 <span>All Users</span>
                 <div
+                  id="usersCount"
                   class="users-num bg-info-subtle rounded-circle text-primary"
                 >
-                  5
+                  <!-- 0 -->
                 </div>
               </div>
               <table class="w-100">
@@ -84,45 +87,12 @@
                     <th class="p-3">Actions</th>
                   </tr>
                 </thead>
-                <tbody class="">
-                  <tr class="">
-                    <td class="d-flex align-items-center gap-2 p-3">
-                      <span class="user-badge">AH</span>
-                      <span>Ahmed Hesham</span>
+                <tbody id="usersTableBody" class="">
+                  <!-- <tr>
+                    <td colspan="5" class="text-center text-secondary py-4">
+                      No users found. Click "Add User" to create one.
                     </td>
-                    <td class="">
-                      <span class="user-role">Super Admin</span>
-                    </td>
-                    <td class="p-3">Ahmed@gmail.com</td>
-                    <td class="p-3">20000$</td>
-                    <td class="p-3">
-                      <button
-                        class="btn bg-body-secondary border px-4 text-dark"
-                      >
-                        Edit
-                      </button>
-                      <button class="btn bg-danger text-light">Delete</button>
-                    </td>
-                  </tr>
-                  <tr class="">
-                    <td class="d-flex align-items-center gap-2 p-3">
-                      <span class="user-badge">AH</span>
-                      <span>Ahmed Hesham</span>
-                    </td>
-                    <td class="">
-                      <span class="user-role">Super Admin</span>
-                    </td>
-                    <td class="p-3">Ahmed@gmail.com</td>
-                    <td class="p-3">20000$</td>
-                    <td class="p-3">
-                      <button
-                        class="btn bg-body-secondary border px-4 text-dark"
-                      >
-                        Edit
-                      </button>
-                      <button class="btn bg-danger text-light">Delete</button>
-                    </td>
-                  </tr>
+                  </tr> -->
                 </tbody>
               </table>
             </div>
@@ -131,5 +101,6 @@
       </div>
     </main>
     <script src="./script.js"></script>
+    <!-- <script src="./test.js"></script>   -->
   </body>
 </html>
