@@ -67,6 +67,7 @@
           Task Tracker
         </a>
         <a
+          id="2"
           href="#"
           class="tasky-tab flex-fill text-center text-decoration-none rounded-pill"
         >
@@ -83,6 +84,7 @@
           <h2 id="newTaskHeading" class="section-title mb-4">New Task</h2>
 
           <form
+            id="taskForm"
             class="d-flex flex-column flex-md-row align-items-stretch align-items-md-center gap-2 gap-md-3"
           >
             <div class="flex-grow-1">
@@ -102,11 +104,11 @@
                 >Task category</label
               >
               <select id="taskCategory" class="form-select tasky-select">
-                <option value="" selected>Select option</option>
+                <option value="">Select option</option>
                 <option value="Meeting">Meeting</option>
                 <option value="Work">Work</option>
-                <option value="Personal">Study</option>
-                <option value="Design">Other</option>
+                <option value="Study">Study</option>
+                <option value="Other">Other</option>
               </select>
             </div>
 
@@ -136,51 +138,11 @@
         </div>
 
         <!-- Task List -->
-        <div class="d-flex flex-column gap-3">
-          <article class="task-item-card card border">
-            <div
-              class="card-body d-flex flex-wrap justify-content-between align-items-center gap-3 px-4 py-3"
-            >
-              <div class="d-flex align-items-center gap-3">
-                <input
-                  type="checkbox"
-                  id="taskCheck1"
-                  class="form-check-input task-checkbox m-0"
-                  aria-label="Mark Add Task as completed"
-                />
-                <div>
-                  <label for="taskCheck1" class="task-title d-block mb-1">
-                    Add Task
-                  </label>
-                  <span class="task-badge d-inline-block rounded-pill">
-                    Meeting
-                  </span>
-                </div>
-              </div>
-              <!-- Task Timer -->
-              <div class="d-flex align-items-center gap-3 ms-auto">
-                <span class="task-timer">00:00:04</span>
-
-                <button
-                  type="button"
-                  class="btn action-circle-btn play-btn rounded-circle d-inline-flex align-items-center justify-content-center"
-                  aria-label="Start timer"
-                >
-                  <i class="fa-solid fa-play" aria-hidden="true"></i>
-                </button>
-
-                <button
-                  type="button"
-                  class="btn action-circle-btn delete-btn rounded-circle d-inline-flex align-items-center justify-content-center"
-                  aria-label="Delete task"
-                >
-                  <i class="fa-regular fa-trash-can" aria-hidden="true"></i>
-                </button>
-              </div>
-            </div>
-          </article>
+        <div id="taskList" class="d-flex flex-column gap-3">
+          <!-- Task Card -->
         </div>
       </section>
     </main>
+    <script src="./main.js"></script>
   </body>
 </html>
